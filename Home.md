@@ -13,7 +13,6 @@ index-servers =
   pypitest
 
 [pypi]
-repository: https://pypi.python.org/pypi
 username: Cyberbotics
 password: password
 
