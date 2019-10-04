@@ -1,0 +1,23 @@
+## Release the Package
+```
+python setup.py bdist_wheel
+python -m twine upload dist/*
+```
+
+To upload you have to make sure that `C:\Users\UserName\.pypirc` / `~/.pypirc` contains:
+```
+[distutils]
+index-servers =
+  pypi
+  pypitest
+
+[pypi]
+repository: https://pypi.python.org/pypi
+username: Cyberbotics
+password: password
+
+[pypitest]
+repository: https://test.pypi.org/legacy/
+username: Cyberbotics
+password: password
+```
