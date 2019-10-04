@@ -1,7 +1,7 @@
 ## Release the Package
 ```
 python setup.py bdist_wheel
-python -m twine upload dist/*
+python -m twine upload --repository pypi dist/*
 #python -m twine upload --repository pypitest dist/*
 ```
 
