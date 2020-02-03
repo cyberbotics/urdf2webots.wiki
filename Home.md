@@ -1,3 +1,9 @@
+## Install dependencies
+```
+pip install setuptools
+pip install wheel
+pip install twine
+```
 ## Release the Package
 ```
 python setup.py bdist_wheel
