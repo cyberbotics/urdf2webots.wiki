@@ -1,8 +1,6 @@
 ## Install dependencies
 ```
-pip install setuptools
-pip install wheel
-pip install twine
+python -m pip install setuptools wheel twine
 ```
 ## Release the Package
 ```
