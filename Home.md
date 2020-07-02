@@ -3,6 +3,12 @@
 python -m pip install setuptools wheel twine
 ```
 ## Release the Package
+
+### Automatically
+
+Creating a new Github release will trigger the `Upload Python Package` Github action that will create and upload the package automatically.
+
+### Manually
 ```
 python setup.py bdist_wheel
 python -m twine upload --repository pypi dist/*
