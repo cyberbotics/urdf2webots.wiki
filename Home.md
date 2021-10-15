@@ -7,6 +7,7 @@ python -m pip install setuptools wheel twine
 ### Automatically
 
 Creating a new GitHub release will trigger the `Upload Python Package` GitHub action that will create and upload the package automatically.
+
 **Note:**: don't save the release as a draft, but publish it directly otherwise the GitHub action will not be triggered.
 
 ### Manually
