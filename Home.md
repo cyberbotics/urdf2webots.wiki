@@ -4,6 +4,8 @@ python -m pip install setuptools wheel twine
 ```
 ## Release the Package
 
+Update the version in the `setup.py` file [here](https://github.com/cyberbotics/urdf2webots/blob/45a7189b7b82fd0f976bd94910ace9b0e447e96a/setup.py#L8).
+
 ### Automatically
 
 Creating a new GitHub release will trigger the `Upload Python Package` GitHub action that will create and upload the package automatically.
